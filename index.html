@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SDIHS</title>
+
+    <style>
+
+        body {
+            margin: 0;
+            background-color: white;
+        }
+
+        header {
+            background: linear-gradient(to right, thistle, lightgreen);
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background: linear-gradient(to right, orange, green);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav li {
+            position: relative;
+        }
+
+        nav a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 15px 20px;
+        }
+
+        nav a:hover {
+            background: linear-gradient(pink,brown);
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background: linear-gradient(orange,blue);
+            min-width: 160px;
+            z-index: 1;
+        }
+
+        .dropdown-content a {
+            padding: 12px;
+        }
+
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+  
+        .container {
+            display: flex;
+            min-height: 500px;
+        }
+
+        aside {
+            width: 200px;
+            padding: 20px;
+            background: linear-gradient(to bottom, green,blue);
+        }
+
+        aside a {
+            display: block;
+            color: midnightblue;
+            text-decoration: none;
+            padding: 12px;
+        }
+
+        aside a:hover {
+            background-color: green;
+        }
+
+        main {
+            flex: 1;
+            padding: 30px;
+            background: linear-gradient(to bottom, blue,green);
+        }
+
+        main h2 {
+            color: midnightblue;
+        }
+
+        footer {
+            background: linear-gradient(to right, orange,blue);
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Santa Domingo Integrated High School</h1>
+        <p>Barangay Santa Domingo, Santa Rosa City, Laguna</p>
+    </header>
+
+    <nav>
+        <ul>
+
+       
+                <a href="http://127.0.0.1:17840/main/0/storage/emulated/0/personal.html">HOME</a>
+
+                <div class="dropdown-content">
+                    <a href="TECHNOLOGY AND LIVELIHOOD EDUCATION ICT Grade 9 ang Grade 10 VISUAL ARTS"></a>
+                </div>
+            </li>
+
+            <li class="dropdown">
+                <a href="http://127.0.0.1:17840/main/0/storage/emulated/0/coming.html">TERM1</a>
+
+               
+                </div>
+            </li>
+
+            <li class="dropdown">
+                <a href="#">TERM2</a>
+
+                <div class="dropdown-content">
+                    <a href="http://127.0.0.1:17840/main/0/storage/emulated/0/man.html">WORKING WITH ELEMENTS</a>
+       <a href="http://127.0.0.1:17840/main/0/storage/emulated/0/ArellanoRenz.html">WORKING WITH ATTRIBUTES</a>
+       <a href="http://127.0.0.1:17840/main/0/storage/emulated/0/nexfile.html">WORKING WITH IMAGES</a>
+       <a href="http://127.0.0.1:17840/main/0/storage/emulated/0/aray.html">BORDER</a>
+       <a href="http://127.0.0.1:17840/main/0/storage/emulated/0/FINALDOCU.html">LINKS</a>
+       <a href="http://127.0.0.1:17840/main/0/storage/emulated/0/FINALDOCU.html">BUTTONS</a>
+       <a href="http://127.0.0.1:17840/main/0/storage/emulated/0/list.html">LIST OF ACTIVITIES</a>
+       <a href="http://127.0.0.1:17840/main/0/storage/emulated/0/table.html">TABLE</a>
+       <a href="http://127.0.0.1:17840/main/0/storage/emulated/0/alignment.html">ALIGNMENT</a>
+       <a href="http://127.0.0.1:17840/main/0/storage/emulated/0/transition.html">TRANSITION</a>
+       <a href="http://127.0.0.1:17840/main/0/storage/emulated/0/animation%20wit%20gif.html">ANIMATION</a>             
+       <a href="http://127.0.0.1:17840/main/0/storage/emulated/0/performance.html">PERFORMANCE</a>
+
+                </div>
+            </li>
+  
+                <li class="dropdown">
+                <a href="http://127.0.0.1:17840/main/0/storage/emulated/0/coming.html">TERM3</a>
+
+                
+
+
+<li class="dropdown">
+                <a href="https://www.facebook.com/share/1H8GwPSG2c/">about</a>
+
+                </div>
+            </li>
+                
+        </ul>
+    </nav>
+
+    <div class="container">
+
+        <aside>
+            <h3></h3>
+
+            <a href="#" onclick="showPage('objectives')">MISSION</a>
+            <a href="#" onclick="showPage('legal')">VISION</a>
+            <a href="#" onclick="showPage('references')">CORE VALUES</a>
+            <a href="#" onclick="showPage('activities')">PHILOSOPHY</a>
+        </aside>
+
+        <main id="content">
+
+            <h2>WELCOME TO!</h2>
+
+            <p>
+                TECHNOLOGY AND LIVELIHOOD EDUCATION ICT Grade 9 ang Grade 10 VISUAL ARTS
+            </p>
+
+        </main>
+
+    </div>
+
+    <footer>
+        <p>© Batang Santo likas na mabait, matalino, at aktibo!- 10-halcon</p>
+        <p>All Rights Reserved.</p>
+    </footer>
+
+    <script>
+
+        var pages = {
+
+            objectives: `
+                <h2>MISSION</h2>
+                <p>To protect and promote the right of
+every Filipino to quality, equitable,
+culture-based, and complete basic
+education where:</p>
+
+<p>Students learn in a child-friendly,
+gender sensitive, safe and
+motivating environment</p>
+
+<p>Teachers facilitate learning and
+constantly nurture every learner
+Administrators and staff, as
+stewards of the institution,
+ensure an enabling and supportive
+environment for effective learning
+to happen</p>
+
+<p> Family, community and other
+stake holders are actively engaged
+and share responsibility for
+developing lifelong learners.</p>
+
+            `,
+
+            legal: `
+                <h2>VISION</h2>
+            <p>We dream of Filipinos
+who passionately love their
+country
+and whose competencies and
+values
+enable them to realize their full
+potential
+and contribute meaningfully to
+building the nation.</p>
+As a learner-centered public
+institution,
+the Department of Education
+continuously improves itself
+to better serve its stakeholders.</p>
+            `,
+
+            references: `
+                <h2>CORE VALUES</h2>
+                
+<p>Maka-Diyos</p></i></bold>
+
+<p>Maka-tao</p></i></bold>
+
+<p>Makakalikasan</p><i></bold>
+
+<p>Makabansa</p>
+            `,
+
+            activities: `
+                <h2>PHILOSOPHY</h2>
+                <p>The philosophies shape the principles that guide teaching and learning in the Philippines' education system.
+Perennialism
+Progressivism
+Reconstructionism
+Existentialism
+Pragmatism
+Rationalism
+Utilitarianism
+Empiricism</p>
+            `
+
+        };
+
+        function showPage(page) {
+            document.getElementById("content").innerHTML = pages[page];
+        }
+
+    </script>
+
+</body>
+</html>
